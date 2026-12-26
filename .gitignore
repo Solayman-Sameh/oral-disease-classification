@@ -1,0 +1,47 @@
+# Local environments, editor and notebook caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.local
+credentials.json
+service-account*.json
+serviceAccount*.json
+kaggle.json
+*.pem
+*.key
+
+# Local archive, data, scratch material and outputs
+/archive/
+/local/
+/data/raw/
+/data/processed/
+/data/downloads/
+/data/samples/
+/research/
+/config/
+/runs/
+/outputs/
+/alerts/
+*.zip
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep the deployed checkpoint and minimal provenance metadata; omit other weights.
+/models/*
+!/models/fine-tuned/
+/models/fine-tuned/*
+!/models/fine-tuned/class_to_idx.json
+!/models/fine-tuned/model_comparison.csv
+!/models/fine-tuned/selected_model.json
+*.pt
+*.pth
+*.ckpt
+*.onnx
+!/models/fine-tuned/best.pt
